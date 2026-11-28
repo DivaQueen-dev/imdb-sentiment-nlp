@@ -1,0 +1,28 @@
+{
+  "dataset": "sample",
+  "n_reviews": 80,
+  "best_model": "Naive Bayes",
+  "results": {
+    "Naive Bayes": {
+      "accuracy": 0.75,
+      "f1": 0.7143,
+      "cv_accuracy_mean": 0.6256,
+      "cv_accuracy_std": 0.0528,
+      "train_seconds": 0.05
+    },
+    "Logistic Regression": {
+      "accuracy": 0.625,
+      "f1": 0.625,
+      "cv_accuracy_mean": 0.6256,
+      "cv_accuracy_std": 0.0205,
+      "train_seconds": 0.07
+    },
+    "Linear SVM": {
+      "accuracy": 0.625,
+      "f1": 0.625,
+      "cv_accuracy_mean": 0.6256,
+      "cv_accuracy_std": 0.0205,
+      "train_seconds": 0.04
+    }
+  }
+}

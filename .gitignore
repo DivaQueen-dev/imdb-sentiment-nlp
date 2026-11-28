@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large downloaded data
+data/aclImdb/
+data/aclImdb_v1.tar.gz
+data/imdb_reviews.csv
+
+# Trained models (re-create with: python -m src.train)
+models/*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
