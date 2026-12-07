@@ -12,7 +12,7 @@ and a small web demo.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Custom text preprocessing** (no heavy NLP libraries needed): lowercasing, HTML and URL removal,
   contraction expansion, stopword removal and **negation handling** (`"not good"` → `not_good`)
@@ -47,7 +47,7 @@ Nlp/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone and install
 
@@ -97,7 +97,7 @@ python -m pytest -v
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ### 1. Preprocessing (`src/preprocess.py`)
 
@@ -134,7 +134,7 @@ All three are trained with the same TF-IDF pipeline, compared on a held-out test
 
 ---
 
-## 📊 Results
+## Results
 
 > The plots below are created by `python -m src.train`. Run it with `--data imdb`
 > to get the full-dataset results, then commit the updated `results/` folder.
@@ -162,7 +162,7 @@ reaches about **88 to 90% accuracy**.
 
 ---
 
-## 📚 Dataset
+##  Dataset
 
 - **Sample data**: 80 short reviews written for this project (40 positive, 40 negative)
 - **IMDB**: [Large Movie Review Dataset](https://ai.stanford.edu/~amaas/data/sentiment/) by
